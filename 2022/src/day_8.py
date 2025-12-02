@@ -29,7 +29,7 @@ def number1(data):
 
 
 def number2(data):
-    return data * 3
+    return data
 
 def main():
     file = open("../res/8_2022")
