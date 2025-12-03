@@ -29,7 +29,17 @@ def number1(data):
 
 
 def number2(data):
-    return data
+    maximum = 0
+    array = []
+    for i in range(len(data) - 1):
+        array.append([])
+        for j in range(len(data[i])):
+            array[i].append(int(data[i][j]))
+    for i in range(len(array)):
+        for j in range(len(array[i])):
+            ...
+
+    print("maximum", maximum)
 
 def main():
     file = open("../res/8_2022")

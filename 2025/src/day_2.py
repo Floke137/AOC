@@ -16,7 +16,6 @@ def number2(data):
         numbers = num_range.split("-")
         for num in range(int(numbers[0]), int(numbers[1]) + 1):
             length = len(str(num))
-            #print(str(num)[0:length])
             for step in range(1, length):
                 splits = []
                 pos = 0
