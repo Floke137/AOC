@@ -1,6 +1,3 @@
-from turtledemo.chaos import jumpto
-
-
 def number1(data):
     result = 0
     for num_range in data:
