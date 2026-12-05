@@ -1,4 +1,5 @@
 import math
+import time
 
 
 def number1(data):
@@ -49,7 +50,7 @@ def number1(data):
     result = lengths[0]
     for i in range(1, 3):
         result *= lengths[i]
-    print(result)
+    return result
 
 def number2(data):
     distances = {}
@@ -61,8 +62,7 @@ def number2(data):
             dist = math.sqrt(pow(int(x) - int(a), 2) + pow(int(y) - int(b), 2) + pow(int(z) - int(c), 2))
             distances.update({dist: (data[i], data[j])})
     while True:
-        minimum = min(distances.keys())
-        minimals = distances[minimum]
+        minimals = distances.pop(min(distances.keys()))
         tmp_idx = -1
         tmp = ""
         added = False
@@ -104,15 +104,15 @@ def number2(data):
             final.append([])
             final[len(final) - 1].append(minimals[0])
             final[len(final) - 1].append(minimals[1])
-        distances.pop(minimum)
+
 
 
 def main():
     file = open("../res/8_2025")
     data = file.read().split("\n")
-
-    number1(data)
-    print(number2(data))
+    start = time.time()
+    print(number1(data), "seconds:", time.time() - start)
+    print(number2(data), "seconds:", time.time() - start)
 
 if __name__ == '__main__':
     main()
